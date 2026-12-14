@@ -1,0 +1,18 @@
+# Scratch & generated test documentation outputs
+tmp/
+dist/
+*.tmp.md
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+
+# OS / Editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
