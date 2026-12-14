@@ -52,6 +52,7 @@ test("skill frontmatter, links, and .agents/skills.json are valid", () => {
   const skillDir = path.join(repoRoot, "doc-for-front-team");
   const skillMd = fs.readFileSync(path.join(skillDir, "SKILL.md"), "utf8");
   assert.match(skillMd, /^---\r?\nname: doc-for-front-team\r?\n/);
+  assert.match(skillMd, /"dfft"/);
 
   const links = [...skillMd.matchAll(/\]\((\.\/[^)]+)\)/g)].map((m) => m[1]);
   assert.ok(links.length >= 3);

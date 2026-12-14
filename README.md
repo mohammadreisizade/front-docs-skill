@@ -65,27 +65,36 @@ Copy `doc-for-front-team/` into `.agents/skills/doc-for-front-team/` inside your
 
 ## Prompt Usage Guide (نحوه استفاده در پرامپت)
 
-Once installed, trigger the skill in chat naturally:
+Once installed, trigger the skill in chat naturally using either **`dfft`** (shorthand) or **`doc for front team`**:
 
-**1. Simple trigger:**
+**1. Quick shorthand trigger (`dfft`):**
+```text
+dfft برای بخش auth
+```
+or:
+```text
+dfft src/modules/orders
+```
+
+**2. Full phrase trigger:**
 ```text
 doc for front team برای بخش auth
 ```
 
-**2. Specify module path and output file:**
+**3. Specify module path and output file:**
 ```text
-doc for front team
+dfft
 بخش: src/modules/orders
 خروجی رو توی docs/api/orders-front-doc.md ذخیره کن
 ```
 
-**3. Highlight specific edge cases to inspect:**
+**4. Highlight specific edge cases to inspect:**
 ```text
-doc for front team برای بخش wallet
+dfft برای بخش wallet
 تمامی حالت‌های خروجی پرداخت، خطاهای ۴۰۹/۴۲۲ و نحوه invalid کردن کش رو هم کامل بیار.
 ```
 
-**4. Explicit skill mention (if multiple documentation skills exist):**
+**5. Explicit skill mention (if multiple documentation skills exist):**
 ```text
 از اسکیل doc-for-front-team استفاده کن و برای ماژول payments داکیومنت بساز.
 ```

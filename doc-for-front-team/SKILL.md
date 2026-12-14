@@ -5,8 +5,8 @@ description: >-
   frontend team from backend source code, including all possible response
   variants with concrete JSON examples, error schemas, TypeScript types,
   business logic, state transitions, and frontend integration notes. Activate
-  whenever the user says "doc for front team" or asks to document backend APIs
-  or endpoints for frontend developers.
+  whenever the user says "doc for front team", "dfft", or asks to document
+  backend APIs or endpoints for frontend developers.
 ---
 
 # Backend API Documentation for Frontend Team (Persian)
